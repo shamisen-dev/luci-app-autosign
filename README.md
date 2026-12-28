@@ -1,5 +1,7 @@
 # luci-app-autosign
 
+**中文** | [English](README_EN.md)
+
 [![Release](https://img.shields.io/github/v/release/shamisen-dev/luci-app-autosign?color=5e72e4)](https://github.com/shamisen-dev/luci-app-autosign/releases)
 [![Downloads](https://img.shields.io/github/downloads/shamisen-dev/luci-app-autosign/total?color=15803d)](https://github.com/shamisen-dev/luci-app-autosign/releases)
 [![Size](https://img.shields.io/badge/installer-~26KB-blue)](#安装)
