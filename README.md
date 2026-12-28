@@ -1,6 +1,19 @@
 # luci-app-autosign
 
-OpenWrt 定时自动签到 LuCI 插件。纯 Shell + UCI + LuCI JS 实现，不依赖 Docker、Python 或 Node，适合硬路由和小内存设备。支持 OpenWrt 21.02 / 23.05 / 24.10 / 25.12+ 及 iStoreOS。
+[![Release](https://img.shields.io/github/v/release/shamisen-dev/luci-app-autosign?color=5e72e4)](https://github.com/shamisen-dev/luci-app-autosign/releases)
+[![Downloads](https://img.shields.io/github/downloads/shamisen-dev/luci-app-autosign/total?color=15803d)](https://github.com/shamisen-dev/luci-app-autosign/releases)
+[![Size](https://img.shields.io/badge/installer-~26KB-blue)](#安装)
+[![OpenWrt](https://img.shields.io/badge/OpenWrt-21.02%20~%2025.12%2B-00b5e2)](#安装)
+[![License](https://img.shields.io/badge/License-Apache--2.0-orange)](LICENSE)
+
+OpenWrt / iStoreOS 轻量定时自动签到 LuCI 插件。纯 Shell + UCI + LuCI JS 实现，**不依赖 Docker、Python 或 Node**，安装包仅 **~26 KB**，硬路由和小内存设备也能轻松长期挂机。
+
+| 对比维度 | luci-app-autosign | 青龙面板 / Docker 方案 |
+| :--- | :--- | :--- |
+| **运行依赖** | 仅 `curl`（OpenWrt 内置/极轻） | Docker + Node / Python（需大内存软路由） |
+| **磁盘占用** | **~26 KB**（硬路由 Flash 友好） | 数百 MB ~ 数 GB |
+| **上手门槛** | 浏览器复制 cURL 一键导入 / 内置预设模板 | 需配置容器、拉库、环境变量 |
+| **推送与防打扰** | 10 种渠道 + 仅失败告警 + 每日汇总日报 | 需额外配置通知脚本 |
 
 ## 功能
 
