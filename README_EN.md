@@ -74,7 +74,13 @@ apk add --allow-untrusted luci-app-autosign-1.4.0-r1.apk
 2. Open **iStore** -> **Manual Install**, upload the file, and install.
 3. Refresh LuCI and configure under **Services -> AutoSign (定时签到)**.
 
-### Method 4: Build from OpenWrt SDK / Source
+### Method 4: Build from OpenWrt SDK / Third-Party Feeds
+
+`luci-app-autosign` is included in popular third-party OpenWrt package feeds — if you use them, simply select `LuCI -> Applications -> luci-app-autosign` in `make menuconfig`:
+- [`kenzok8/openwrt-packages`](https://github.com/kenzok8/openwrt-packages)
+- [`kiddin9/op-packages`](https://github.com/kiddin9/op-packages)
+
+Or clone directly into your OpenWrt source tree:
 
 ```sh
 git clone https://github.com/shamisen-dev/luci-app-autosign.git package/luci-app-autosign

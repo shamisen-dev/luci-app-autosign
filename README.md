@@ -56,9 +56,13 @@ wget -O /tmp/luci-app-autosign.run https://github.com/shamisen-dev/luci-app-auto
 2. 进入路由器后台，打开 **iStore** -> **手动安装**，上传该文件并安装。
 3. 刷新页面后，在左侧 **服务** -> **定时签到** 中配置。
 
-### 方式三：随固件源码编译
+### 方式三：随固件源码编译 / 第三方软件源
 
-在 OpenWrt 源码目录下拉取仓库：
+本插件已被以下热门 OpenWrt 第三方软件源收录，使用对应 Feed 时可直接在 `make menuconfig` -> `LuCI -> Applications -> luci-app-autosign` 中勾选：
+- [`kenzok8/openwrt-packages`](https://github.com/kenzok8/openwrt-packages)
+- [`kiddin9/op-packages`](https://github.com/kiddin9/op-packages)
+
+也可以在 OpenWrt 源码目录下手动拉取本仓库：
 
 ```sh
 git clone https://github.com/shamisen-dev/luci-app-autosign.git package/luci-app-autosign
